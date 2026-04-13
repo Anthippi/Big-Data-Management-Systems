@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redis Events App</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Event Manager Powered by Redis</h1>
+
+    <div class="tabs">
+        <button class="tablinks active" onclick="openTab(event, 'UserTab')">Χρήστης & Chat</button>
+        <button class="tablinks" onclick="openTab(event, 'SearchTab')">Αναζήτηση</button>
+        <button class="tablinks" onclick="openTab(event, 'AdminTab')">Admin Panel</button>
+    </div>
+
+    <div id="UserTab" class="tabcontent" style="display: block;">
+        <div class="section">
+            <h3>Κάνε Check-in σε ένα Event</h3>
+            <input type="email" id="emailInput" placeholder="Το email σου (π.χ. admin@test.com)" value="admin@test.com">
+            <select id="eventSelect">
+                <option value="">Φόρτωση ενεργών events...</option>
+            </select>
+            <button onclick="checkIn()">Είσοδος (Check-in)</button>
+            <p id="checkinStatus" style="font-weight: bold;"></p>
+        </div>
+
+        <div class="section" id="chatSection" style="display: none;">
+            <h3>Live Chat (Event <span id="currentEvent"></span>) 
+                <span id="participantCount" style="color: #d32f2f; font-size: 0.8em; margin-left: 10px;">-- online</span>
+            </h3>
+            <div class="chat-box" id="chatBox"></div>
+            <input type="text" id="chatMessage" placeholder="Γράψε ένα μήνυμα..." onkeypress="if(event.key === 'Enter') sendMessage()">
+            <button onclick="sendMessage()">Αποστολή Μηνύματος</button>
+            
+            <div style="display: flex; gap: 10px; margin-top: 10px;">
+                <button onclick="loadChat()" style="background-color: #1976d2; flex: 1;">Ανανέωση Chat</button>
+                <button onclick="checkOut()" style="background-color: #ff9800; flex: 1;">Αποχώρηση</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="SearchTab" class="tabcontent" style="display: none;">
+        <div class="section">
+            <h3>Αναζήτηση κοντινών events</h3>
+            <p style="font-size: 0.9em; color: #666;">Δοκίμασε συντεταγμένες Αθήνας: Lat 37.98, Lon 23.72</p>
+            <div style="display: flex; gap: 10px;">
+                <input type="number" id="latInput" placeholder="Latitude" step="0.0001" value="37.98">
+                <input type="number" id="lonInput" placeholder="Longitude" step="0.0001" value="23.72">
+            </div>
+            <button onclick="findNearbyEvents()" style="background-color: #4CAF50;">Αναζήτηση Περιοχής</button>
+            <p id="geoResults" style="font-weight: bold;"></p>
+        </div>
+    </div>
+
+    <div id="AdminTab" class="tabcontent" style="display: none;">
+        <div class="section">
+            <h3>Χειροκίνητος έλεγχος</h3>
+            <p style="font-size: 0.9em; color: #666;">Ξεκίνησε ή σταμάτησε ένα Event εκτός προγράμματος.</p>
+            <input type="text" id="adminEventId" placeholder="ID του Event (π.χ. 300)">
+            <div style="display: flex; gap: 10px;">
+                <button onclick="startEvent()" style="background-color: #4CAF50; flex: 1;">Έναρξη event</button>
+                <button onclick="stopEvent()" style="background-color: #d32f2f; flex: 1;">Διακοπή event</button>
+            </div>
+            <p id="adminStatus" style="font-weight: bold;"></p>
+        </div>
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
