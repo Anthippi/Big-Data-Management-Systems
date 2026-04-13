@@ -1,0 +1,37 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; }
+
+.container { max-width: 800px; margin: auto; background: white; padding: 0; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); overflow: hidden; }
+
+h1 { color: #d32f2f; text-align: center; padding: 20px 0 10px 0; margin: 0;}
+
+.section { margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px; }
+
+input, button, select { padding: 10px; margin: 5px 0; width: 100%; box-sizing: border-box; }
+
+button { background-color: #d32f2f; color: white; border: none; cursor: pointer; font-weight: bold; border-radius: 5px;}
+
+button:hover { background-color: #b71c1c; filter: brightness(0.9); }
+
+.chat-box { height: 250px; overflow-y: scroll; background: #fafafa; border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; border-radius: 5px;}
+
+.msg { margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid #eee; }
+
+.msg span.email { font-weight: bold; color: #1976d2; }
+
+.msg span.time { font-size: 0.8em; color: gray; margin-left: 5px; }
+
+.tabs { display: flex; background-color: #f1f1f1; border-bottom: 1px solid #ccc; margin-top: 10px;}
+
+.tabs button { background-color: inherit; color: #333; float: left; border: none; outline: none; cursor: pointer; padding: 14px 16px; transition: 0.3s; font-size: 16px; margin: 0; border-radius: 0; flex: 1; }
+
+.tabs button:hover { background-color: #ddd; }
+
+.tabs button.active { background-color: #d32f2f; color: white; }
+
+
+.tabcontent { padding: 20px; border-top: none; background: white; animation: fadeEffect 0.5s; }
+
+@keyframes fadeEffect {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
