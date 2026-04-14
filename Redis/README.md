@@ -59,8 +59,9 @@ graph TD
     SCHEDULER -->|"Διαρκής Έλεγχος (Cron-like)"| REDIS
 ```
 
-ΔΟΜΗ ΑΡΧΕΙΩΝ ΤΟΥ PROJECT:
+### ΔΟΜΗ ΑΡΧΕΙΩΝ ΤΟΥ PROJECT:
 ```/
+(root)
 ├── app.py                 
 ├── database.py            
 ├── logic.py               
@@ -81,29 +82,33 @@ graph TD
     └── test_advanced.py
 ```
 
-ΠΡΟΑΠΑΙΤΟΥΜΕΝΑ:
+## ΠΡΟΑΠΑΙΤΟΥΜΕΝΑ:
 1. Να είναι εγκατεστημένη η Python
 2. Να είναι εγκατεστημένες οι βιβλιοθήκες: 
    pip install flask redis requests
 3. Να τρέχει ένας τοπικός Redis Server στην προεπιλεγμένη θύρα `localhost:6379`.
 
-ΟΔΗΓΙΕΣ ΕΚΤΕΛΕΣΗΣ (Windows):
+### ΟΔΗΓΙΕΣ ΕΚΤΕΛΕΣΗΣ (Windows):
 Απλά κάντε διπλό κλικ στο αρχείο "start_project.bat". 
 Το script θα αναλάβει να:
 - Καθαρίσει και να φορτώσει τα αρχικά δοκιμαστικά δεδομένα στη Redis.
 - Ξεκινήσει το Flask API και τον Scheduler.
 - Ανοίξει αυτόματα την Web Εφαρμογή στον browser `http://127.0.0.1:5000`.
 
-ΕΝΑΛΛΑΚΤΙΚΗ ΕΚΤΕΛΕΣΗ:
+### ΕΝΑΛΛΑΚΤΙΚΗ ΕΚΤΕΛΕΣΗ:
 1. Τρέξτε: python create_test_data.py
 2. Τρέξτε: python app.py
 3. Ανοίξτε τον browser στο `http://127.0.0.1:5000`
-
-ΤΕΣΤ API Endpoints:
-Για να δείτε την επαλήθευση και των 13 endpoints που ζητήθηκαν, μπορείτε να τρέξετε το αυτόματο script δοκιμών:
-- python tests/test_endpoints.py
-Για να δοκιμάσετε την αντοχή του συστήματος στον ταυτοχρονισμό, μπορείτε να τρέξετε το advanced script που προσομοιώνει 50 χρήστες οι οποίοι κάνουν check-in και στέλνουν μηνύματα ταυτόχρονα:
-- python tests/test_advanced.py
+---
+### ΤΕΣΤ API Endpoints:
+- Για να δείτε την επαλήθευση και των 13 endpoints που ζητήθηκαν, μπορείτε να τρέξετε το αυτόματο script δοκιμών:
+```py
+python tests/test_endpoints.py
+```
+- Για να δοκιμάσετε την αντοχή του συστήματος στον ταυτοχρονισμό, μπορείτε να τρέξετε το advanced script που προσομοιώνει 50 χρήστες οι οποίοι κάνουν check-in και στέλνουν μηνύματα ταυτόχρονα:
+```py
+python tests/test_advanced.py
+```
 
 ### API ENDPOINTS
 Η εφαρμογή εκθέτει τα παρακάτω RESTful endpoints για την επικοινωνία με το Frontend:
