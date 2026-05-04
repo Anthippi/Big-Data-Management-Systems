@@ -1,14 +1,5 @@
-<style>
-  .mermaid svg {
-    max-height: 600px;
-    width: auto;
-    margin: 0 auto; 
-    display: block;
-  }
-</style>
 # **Project #2 - MongoDB / Document Stores**
 ## **Big Data Management Systems**
-> **Ανθίππη Φατσέα** 3190209<br/>
 
 ---
 
