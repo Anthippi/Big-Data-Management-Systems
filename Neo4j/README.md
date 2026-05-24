@@ -1,5 +1,5 @@
 # Project #3 - Graph Databases / Neo4j
-**Big Data Management Systems**
+## **Big Data Management Systems**
 ---
 
 ## Introduction and Setup
