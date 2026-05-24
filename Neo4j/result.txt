@@ -1,0 +1,45 @@
+a. List all people
+- Alice
+- Bob
+- Charlie
+- David
+- Eva
+
+b. Friends of Alice
+- Bob
+- Charlie
+
+c. People living in Paris
+- Charlie
+- Eva
+
+d. Friendship Pairs and Year
+- Alice & Bob (Since: 2018)
+- Alice & Charlie (Since: 2019)
+- Bob & David (Since: 2017)
+- Charlie & Eva (Since: 2020)
+
+e. Number of friends per person
+- Alice: 2 friend(s)
+- Bob: 2 friend(s)
+- Charlie: 2 friend(s)
+- David: 1 friend(s)
+- Eva: 1 friend(s)
+
+f. People who like Cooking
+- Charlie
+- Eva
+
+g. Friends sharing a hobby
+- Charlie & Alice share: Reading
+- Alice & Charlie share: Reading
+- Eva & Charlie share: Cooking
+- Charlie & Eva share: Cooking
+
+h. Hobbies count by city
+- London: 3 unique hobbies
+- Paris: 2 unique hobbies
+- New York: 1 unique hobbies
+
+i. Most popular hobby
+- 'Reading' with 2 likes
