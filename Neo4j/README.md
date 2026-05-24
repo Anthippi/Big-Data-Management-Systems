@@ -1,6 +1,6 @@
 # Project #3 - Graph Databases / Neo4j
 **Big Data Management Systems**
->**Ανθίππη Φατσέα 3190209**
+---
 
 ## Introduction and Setup
 This project involves designing a Neo4j graph database to model a social network of users and their hobbies. The database is constructed by importing four datasets: `people.csv`, `friendships.csv`, `hobbies.csv`, and `likes.csv`. I executed various operations including data modeling, graph population using the Neo4j environment, and executing complex Cypher queries **programmatically via a Python script using the official Neo4j driver**.
