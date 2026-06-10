@@ -25,17 +25,16 @@ graph LR
     style D fill:#fbb,stroke:#333,stroke-width:2px
 ```
 Overview of the Azure resources created for the ATM transaction processing project, including the Stream Analytics jobs, the storage account, and the Event Hubs namespace within the resource group.
-<div align="center">
-  <img src="part1.png" width="500" />
-</div>
+
+<img width="1222" height="512" alt="part1" src="https://github.com/user-attachments/assets/dbd2d81e-5c8d-4aa1-b153-f3ee6881a0e7" />
+
 Configuration of the Azure Blob Storage containers (task1 through task5), where each container is dedicated to storing the JSON flat-file output for its respective Stream Analytics job.
-<div align="center">
-  <img src="part3.png" width="300" />
-</div>
+
+<img width="627" height="675" alt="part3" src="https://github.com/user-attachments/assets/5df527af-2b3c-40bc-ba69-0e15b47e711d" />
+
 Monitoring dashboard for the Azure Event Hub, demonstrating successful incoming request traffic and data throughput from the ATM transaction generator script.
-<div align="center">
-  <img src="1.png" width="500" />
-</div>
+
+<img width="1490" height="683" alt="1" src="https://github.com/user-attachments/assets/b4bba8fb-11b0-4289-97a9-d8deffe28e8e" />
 
 ## Implementation Tasks
 
@@ -69,9 +68,9 @@ GROUP BY
 {"area":"Heraklion","NumberOfTransactions":11,"TotalTransactionAmount":1660.0,"WindowEnd":"2026-06-09T19:47:00.0000000Z"}
 {"area":"Athens-North","NumberOfTransactions":8,"TotalTransactionAmount":1130.0,"WindowEnd":"2026-06-09T19:47:00.0000000Z"}
 ```
-<div align="center">
-  <img src="q1.png" width="700" />
-</div>
+
+<img width="1867" height="823" alt="q1" src="https://github.com/user-attachments/assets/2a7698a9-4240-40ab-b67d-a8fab22e4f6c" />
+
 
 ### Task 2: High-Value Withdrawals
 **Objective**: Calculate withdrawals of €200 or more per area every minute, considering the last 10 minutes (Hopping Window).
@@ -105,9 +104,8 @@ GROUP BY
 {"area":"Thessaloniki","HighValueWithdrawals":6,"WindowEnd":"2026-06-09T19:49:00.0000000Z"}
 ```
 
-<div align="center">
-  <img src="q2.png" width="700" />
-</div>
+<img width="1885" height="912" alt="q2" src="https://github.com/user-attachments/assets/20ebaa74-69b1-4672-8bce-6839ec73ff9b" />
+
 
 ### Task 3: Burst Activity per Account
 **Objective**: Detect accounts with 3 or more transactions within 30 seconds using a Sliding Window.
@@ -140,9 +138,9 @@ HAVING
 {"accountId":"ACC-00128","TransactionCount":4,"WindowEnd":"2026-06-09T19:54:54.2411210Z"}
 {"accountId":"ACC-00128","TransactionCount":3,"WindowEnd":"2026-06-09T19:54:57.2286280Z"}
 ```
-<div align="center">
-  <img src="q3.png" width="700" />
-</div>
+
+<img width="1901" height="925" alt="q3" src="https://github.com/user-attachments/assets/86662c86-572a-4767-a134-074053511d88" />
+
 
 ### Task 4: Average Withdrawal Amount per Area
 **Objective**: Calculate the average withdrawal amount per area every 5 minutes (Tumbling Window).
@@ -176,9 +174,8 @@ HAVING
 {"area":"Athens-North","AverageWithdrawalAmount":119.21052631578948,"WindowEnd":"2026-06-09T19:50:00.0000000Z"}
 ```
 
-<div align="center">
-  <img src="q4.png" width="700" />
-</div>
+<img width="1903" height="920" alt="q4" src="https://github.com/user-attachments/assets/e0dce94c-3d94-4c06-9950-2adc3ca27c92" />
+
 
 ### Task 5: Transaction Type Distribution
 **Objective**: Calculate transaction type distribution per area every 5 minutes, considering the last 15 minutes (Hopping Window).
@@ -212,9 +209,8 @@ HAVING
 {"area":"Patras","transactionType":"transfer","TransactionCount":1,"WindowEnd":"2026-06-09T19:45:00.0000000Z"}
 ```
 
-<div align="center">
-  <img src="q5.png" width="700" />
-</div>
+<img width="1875" height="856" alt="q5" src="https://github.com/user-attachments/assets/14bd9c8c-dd33-4c2c-b4b2-86ebf74dbeaf" />
+
 
 ## 4. Conclusion
 The implementation of various windowing techniques (Tumbling, Hopping, Sliding) demonstrated the power of Azure Stream Analytics in deriving real-time insights. The successful generation of JSON files in the designated Blob Storage containers confirms that the system is functioning correctly according to the project requirements.
