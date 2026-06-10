@@ -212,5 +212,5 @@ HAVING
 <img width="1875" height="856" alt="q5" src="https://github.com/user-attachments/assets/14bd9c8c-dd33-4c2c-b4b2-86ebf74dbeaf" />
 
 
-## 4. Conclusion
+## Conclusion
 The implementation of various windowing techniques (Tumbling, Hopping, Sliding) demonstrated the power of Azure Stream Analytics in deriving real-time insights. The successful generation of JSON files in the designated Blob Storage containers confirms that the system is functioning correctly according to the project requirements.
