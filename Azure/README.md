@@ -1,6 +1,5 @@
 # Project #4 - Real-Time Stream Processing with Azure
 ## Big Data Management Systems 2025-2026 
->### Ανθίππη Φατσέα p3190209
 ---
 
 ## Introduction & Objective
